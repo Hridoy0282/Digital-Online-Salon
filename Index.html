@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Beauty Salon </title>
+    <link rel="stylesheet" href="Assets/Style.Css">
+    <script src="./Assets/Script.js"></script>
+</head>
+    <body>
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="spinner"></div>
+      <h2>Welcome to Men's Beauty Salon</h2>
+      <p>Preparing your beauty experience...</p>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <div class="scroll-top" id="scrollTop">↑</div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">Men's perler</div>
+        <div class="contact-info">
+          <div>📍 1000 Toabibi Circuler Lene, Motijhill</div>
+          <div>📧 Dhaka,Bangladesh</div>
+          <div>🕒 Tuesday –  9.00 am – 7.00 pm</div>
+          <div>Saturday & Monday Closed</div>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Instagram">📷</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <div class="nav-content">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#work">OUR WORK</a></li>
+          <li><a href="#about">ABOUT US</a></li>
+          <li><a href="#prices">PRICES</a></li>
+          <li><a href="#contact">CONTACT US</a></li>
+        </ul>
+        <div class="mobile-menu-toggle" id="mobileToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="phone-number">📞 555 222 53 42</div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="floating-elements">
+      <div class="floating-element"></div>
+      <div class="floating-element"></div>
+      <div class="floating-element"></div>
+    </div>
+    <div class="particles" id="particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <h1>This Friday only</h1>
+        <h2>20% off all makeups!</h2>
+        <p>Have time to take advantage of this limited offer! Experience luxury beauty treatments that will transform your look.</p>
+        <a href="#" class="btn" onclick="bookAppointment()">BOOK APPOINTMENT</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-item fadeInUp">
+          <div class="service-icon">💄</div>
+          <h3>Professional Heair cut</h3>
+          <p>With over ten years experience in the industry, our certified therapists are dedicated to providing you the highest quality makeup services using premium products.</p>
+        </div>
+        <div class="service-item fadeInUp">
+          <div class="service-icon">🪒</div>
+          <h3>Painless Depilation</h3>
+          <p>Advanced laser and waxing techniques ensure a comfortable, effective hair removal experience with long-lasting results and minimal discomfort.</p>
+        </div>
+        <div class="service-item fadeInUp">
+          <div class="service-icon">✂️</div>
+          <h3>Haircut and Styling</h3>
+          <p>Expert stylists create personalized looks that complement your face shape and lifestyle, using the latest cutting-edge techniques and premium products.</p>
+        </div>
+        <div class="service-item fadeInUp">
+          <div class="service-icon">👁️</div>
+          <h3>Eyelash Extensions</h3>
+          <p>Enhance your natural beauty with our professional lash extensions, offering volume, length, and stunning results that last for weeks.</p>
+        </div>
+        <div class="service-item fadeInUp">
+          <div class="service-icon">👠</div>
+          <h3>Professional Stylists</h3>
+          <p>Our team of expert stylists provide comprehensive beauty consultations and styling services for special events, photoshoots, and everyday glamour.</p>
+        </div>
+        <div class="service-item fadeInUp">
+          <div class="service-icon">🧴</div>
+          <h3>Spa Procedures</h3>
+          <p>Relax and rejuvenate with our luxury spa treatments including facials, body wraps, and therapeutic massages for complete wellness.</p>
+        </div>
+        <div class="service-item fadeInUp">
+          <div class="service-icon">🔄</div>
+          <h3>Regenerating Treatments</h3>
+          <p>Advanced anti-aging and skin renewal treatments using cutting-edge technology to restore your skin's natural radiance and youthful appearance.</p>
+        </div>
+        <div class="service-item fadeInUp">
+          <div class="service-icon">💅</div>
+          <h3>Manicure & Pedicure</h3>
+          <p>Complete nail care services including classic and gel manicures, pedicures, and nail art by our skilled nail technicians.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="work">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Recent Work</h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">Bridal Elegance</div>
+        <div class="portfolio-item">Glamour Makeup</div>
+        <div class="portfolio-item">Natural Beauty</div>
+        <div class="portfolio-item">Evening Sophistication</div>
+        <div class="portfolio-item">Editorial Style</div>
+        <div class="portfolio-item">Vintage Glamour</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="prices">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Prices</h2>
+      </div>
+      <div class="pricing-tabs">
+        <button class="tab-button active">MAKE-UP</button>
+        <button class="tab-button">MANICURE</button>
+        <button class="tab-button">PEDICURE</button>
+        <button class="tab-button">STONE THERAPY</button>
+        <button class="tab-button">HAIRCUT</button>
+      </div>
+      <div class="pricing-grid" id="pricingGrid">
+        <div class="pricing-item">
+          <div class="pricing-info">
+            <span class="sale-badge">SALE</span>
+            <h3>Sexy Candlelit Eyes</h3>
+            <p>If you've always dreamed to be a darker chic, start with these super smoky eyes and work from there.</p>
+          </div>
+          <div class="price">$79.95</div>
+        </div>
+        <div class="pricing-item">
+          <div class="pricing-info">
+            <span class="sale-badge">SALE</span>
+            <h3>A Mod Smoky Eye</h3>
+            <p>What's the fun in looking your best? If you don't frame black, seductive eyes, add mod wings?</p>
+          </div>
+          <div class="price">$85.15</div>
+        </div>
+        <div class="pricing-item">
+          <div class="pricing-info">
+            <h3>Tropical Teal Liner</h3>
+            <p>If you don't want to match with a statement, but still want to wear gorgeous colors this season.</p>
+          </div>
+          <div class="price">$128.00</div>
+        </div>
+        <div class="pricing-item">
+          <div class="pricing-info">
+            <span class="sale-badge">SALE</span>
+            <h3>Sultry Rocker Eyes</h3>
+            <p>Mix a having a bright moment, we shy not try out the color of the season on your eyes.</p>
+          </div>
+          <div class="price">$95.10</div>
+        </div>
+        <div class="pricing-item">
+          <div class="pricing-info">
+            <span class="sale-badge">SALE</span>
+            <h3>Bold Linen/Vibrant Lips</h3>
+            <p>Sexy eyes aren't just dark smoky eyes. Amp up your look with some colorful shadows you match all the boys' (and girls') heads turn.</p>
+          </div>
+          <div class="price">$69.99</div>
+        </div>
+        <div class="pricing-item">
+          <div class="pricing-info">
+            <h3>Major Mint Eyes</h3>
+            <p>Smoky eyes are the epitome of sexy, so put in case you don't know how to do things. Pile colors.</p>
+          </div>
+          <div class="price">$89.99</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="container">
+      <h2>Book your visit online and save 10%</h2>
+      <a href="#" class="btn-white" onclick="bookOnline()">BOOK YOUR VISIT</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>About Our Salon</h3>
+          <p>With over ten years experience in the industry, our certified therapists are dedicated to providing you the highest quality services using the latest techniques and premium products, all customized to suit your individual requirements and enhance your natural beauty.</p>
+          <div class="social-links" style="margin-top: 25px;">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Salon Location</h3>
+          <div>Body Craft Beauty Salon</div>
+          <div>8008 Zurich, Switzerland</div>
+          <div>Zellwegerstrasse 12</div>
+          <div style="margin-top: 20px;">📞 555 222 53 42</div>
+          <div>📧 info@bodycraft-salon.com</div>
+          <div>🌐 www.bodycraft-salon.com</div>
+        </div>
+        <div class="footer-section">
+          <h3>Instagram Gallery</h3>
+          <div class="gallery">
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Opening Hours</h3>
+          <div class="hours-table">
+            <div><span>Monday</span><span>CLOSED</span></div>
+            <div><span>Tuesday</span><span>09:00 - 19:00</span></div>
+            <div><span>Wednesday</span><span>09:00 - 19:00</span></div>
+            <div><span>Thursday</span><span>09:00 - 19:00</span></div>
+            <div><span>Friday</span><span>09:00 - 19:00</span></div>
+            <div><span>Saturday</span><span>CLOSED</span></div>
+            <div><span>Sunday</span><span>09:00 - 19:00</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Body Craft Beauty Salon. All rights reserved. | Designed with ❤️ for beauty enthusiasts</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
+    
+</body>
+</html>
